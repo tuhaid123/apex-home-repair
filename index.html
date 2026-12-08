@@ -22,7 +22,9 @@ body{overflow-x:clip}
 header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
 .nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none}
-.logo svg{width:40px;height:40px}
+.lgw{display:block;flex:none;width:48px;height:48px;border-radius:50%;overflow:hidden;background:#000}
+.lgw img{width:100%;height:100%;object-fit:cover;transform:scale(1.32);display:block}
+.lgw.big{width:128px;height:128px;margin-bottom:20px;box-shadow:0 0 0 3px rgba(232,137,43,.45),0 12px 30px rgba(0,0,0,.4)}
 .logo span{font-family:Oswald,sans-serif;font-weight:700;font-size:22px;letter-spacing:.5px}
 .logo small{display:block;font-family:Inter;font-weight:500;font-size:11px;color:var(--muted);letter-spacing:1.5px;text-transform:uppercase;margin-top:-4px}
 .links{display:flex;gap:26px;font-weight:500;font-size:15px}
@@ -113,6 +115,7 @@ footer b{color:#fff}
  .logo small{display:none}
  .logo span{font-size:19px;white-space:nowrap}
  h1{font-size:34px}
+ .lgw.big{width:96px;height:96px}
  .preview{font-size:13px}
 }
 </style>
@@ -123,7 +126,7 @@ footer b{color:#fff}
 <header>
  <div class="wrap nav">
   <a class="logo" href="#top" aria-label="APEX Home Repair home">
-   <svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="8" fill="#141414"/><path d="M6 27 20 11l14 16h-5l-9-10-9 10z" fill="#E8892B"/><rect x="16" y="24" width="8" height="8" fill="#E8892B"/></svg>
+   <span class="lgw"><img src="logo.jpg" alt="APEX Home Repair logo"></span>
    <div><span>APEX HOME REPAIR</span><small>Poplar Bluff, MO</small></div>
   </a>
   <nav class="links"><a href="#services">Services</a><a href="#work">Our Work</a><a href="#reviews">Reviews</a><a href="#quote">Free Estimate</a></nav>
@@ -135,6 +138,7 @@ footer b{color:#fff}
 <section class="hero">
  <div class="wrap">
   <div>
+   <span class="lgw big"><img src="logo.jpg" alt=""></span>
    <div class="tag">Serving Poplar Bluff &amp; surrounding areas</div>
    <h1>From small fixes to <em>full projects</em>, we've got your home covered.</h1>
    <p class="lead">Remodels, siding, decks, carpentry, drywall, painting and flooring, done right by a local crew that backs every job with a one-year warranty.</p>
